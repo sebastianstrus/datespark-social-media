@@ -32,8 +32,6 @@ function mediaCard(item) {
   const postURL = `posts/${item.id}.jpg`;
   const reelURL = `reels/${item.id}.mp4`;
   card.querySelector('img').src = postURL;
-  card.querySelector('.category-name').textContent = item.categoryTitle;
-  card.querySelector('h3').textContent = item.question;
   const post = card.querySelector('.post-link');
   post.href = postURL;
   post.setAttribute('aria-label', `Download JPG: ${item.question}`);
@@ -41,7 +39,7 @@ function mediaCard(item) {
   reel.href = reelURL;
   reel.setAttribute('aria-label', `Download MP4: ${item.question}`);
   const preview = card.querySelector('.preview');
-  preview.setAttribute('aria-label', `Preview Reel: ${item.question}`);
+  preview.setAttribute('aria-label', `Preview Reel: ${item.question} (${item.categoryTitle})`);
   preview.addEventListener('click', () => {
     dialogTitle.textContent = item.question;
     video.poster = postURL;
