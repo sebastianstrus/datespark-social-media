@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse and download DateSpark’s English Instagram posts and voiced Reels.">
+  <title>DateSpark Media Library</title>
+  <link rel="icon" href="assets/spark.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="library.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell navigation">
+      <a class="brand" href="./" aria-label="DateSpark media library">
+        <img src="assets/spark.png" width="32" height="32" alt="">
+        <span>Date<span class="gold">Spark</span></span>
+      </a>
+      <a class="nav-link" href="#library">Browse media</a>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">DateSpark<br><em>Media Library</em></h1>
+        <p>Find an English conversation starter and download its Instagram post or voiced Reel.</p>
+        <a class="primary" href="#library">Browse media</a>
+      </div>
+      <img class="hero-art" id="hero-art" width="1080" height="1350" alt="DateSpark question card from Deep Thoughts">
+    </section>
+    <section id="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <h2 id="library-title">Media catalog</h2>
+        <p id="library-count" role="status" aria-live="polite"></p>
+      </div>
+      <div class="filters">
+        <div>
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="">All categories</option>
+          </select>
+        </div>
+        <div>
+          <label for="search">Find a question</label>
+          <input id="search" type="search" placeholder="Search by question or file number" autocomplete="off">
+        </div>
+      </div>
+      <div class="item-grid" id="item-grid"></div>
+      <button type="button" class="control more" id="more" hidden>Load more</button>
+      <noscript><p>Enable JavaScript to search and preview posts and Reels.</p></noscript>
+    </section>
+  </main>
+  <dialog id="preview-dialog" aria-labelledby="preview-title">
+    <div class="dialog-header">
+      <h2 id="preview-title"></h2>
+      <form method="dialog"><button class="control" type="submit">Close</button></form>
+    </div>
+    <video id="preview-video" controls playsinline preload="none"></video>
+  </dialog>
+  <footer class="shell footer">
+    <a href="https://github.com/sebastianstrus/datespark-social-media">View repository on GitHub</a>
+  </footer>
+
+  <template id="item-template">
+    <article class="item">
+      <button class="preview" type="button">
+        <img width="1080" height="1350" loading="lazy" decoding="async" alt="">
+        <span>Preview Reel</span>
+      </button>
+      <div class="item-body">
+        <p class="category-name"></p>
+        <h3></h3>
+        <div class="downloads">
+          <a class="control post-link" download>Post JPG</a>
+          <a class="control reel-link" download>Reel MP4</a>
+        </div>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
