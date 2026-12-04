@@ -1,8 +1,8 @@
 # DateSpark Media Library
 
-Browse English DateSpark questions and download individually hosted media files. The catalog pairs 1080 × 1350 JPEG posts with 1080 × 1920 H.264 Reels, each with its original DateSpark intro and question narration. Corresponding files have identical base names.
+Browse English DateSpark questions and download the paired media files. The catalog pairs 1080 × 1350 JPEG posts with 1080 × 1920 H.264 Reels, each with its original DateSpark intro and question narration. Corresponding files have identical base names.
 
-This public collection contains 1,391 pairs across 10 categories. Ten explicit prompts from the Spicy category are omitted.
+The collection contains 1,401 post and Reel pairs across 10 categories.
 
 ## GitHub Pages
 
